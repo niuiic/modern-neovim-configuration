@@ -20,6 +20,7 @@
 -- ◍ glsl_analyzer
 -- ◍ some-sass-language-server
 -- ◍ css-variables-language-server
+-- ◍ typescript-language-server
 -- ◍ pyright
 -- install plantuml-lsp manually
 
