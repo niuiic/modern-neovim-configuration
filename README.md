@@ -535,7 +535,7 @@ Search files, tags, buffers, history files, marks, projects, git status, etc.
 - [s1n7ax/nvim-window-picker](https://github.com/s1n7ax/nvim-window-picker) - This plugins prompts the user to pick a window and returns the window id of the picked window
 
 	![](https://img.shields.io/github/stars/s1n7ax/nvim-window-picker) ![](https://img.shields.io/github/last-commit/s1n7ax/nvim-window-picker) ![](https://img.shields.io/github/commit-activity/y/s1n7ax/nvim-window-picker)
-- [sontungexpt/url-open](https://github.com/sontungexpt/url-open) - Minimal plugin allow you to open url under cursor in neovim without netrw with default browser of your system and highlight url
+- [sontungexpt/url-open](https://github.com/sontungexpt/url-open) - A Neovim plugin that highlights and safely opens URLs, local paths, and package references under the cursor. Package-aware for npm, PyPI, Cargo, RubyGems, Go, Composer, NuGet, Maven/Gradle, Docker, Nix, and GitHub (no netrw required).
 
 	![](https://img.shields.io/github/stars/sontungexpt/url-open) ![](https://img.shields.io/github/last-commit/sontungexpt/url-open) ![](https://img.shields.io/github/commit-activity/y/sontungexpt/url-open)
 - [sphamba/smear-cursor.nvim](https://github.com/sphamba/smear-cursor.nvim) - 🌠 Neovim plugin to animate the cursor with a smear effect in all terminals
