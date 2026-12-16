@@ -74,9 +74,13 @@ vim.api.nvim_create_autocmd("BufWinLeave", {
 })
 vim.api.nvim_create_autocmd("BufWinEnter", {
 	callback = function()
+		-- view files end with `doautoall SessionLoadPost`; ignore it so nvim-tree's session restore doesn't close/reopen the tree
+		local eventignore = vim.o.eventignore
+		vim.o.eventignore = eventignore == "" and "SessionLoadPost" or eventignore .. ",SessionLoadPost"
 		pcall(function()
 			vim.cmd("silent! loadview")
 		end)
+		vim.o.eventignore = eventignore
 	end,
 })
 
