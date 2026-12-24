@@ -9,7 +9,7 @@ local function fix_all()
 		command = "stylelint.applyAutoFixes",
 		arguments = {
 			{
-				uri = vim.uri_from_bufnr(bufnr),
+				uri = vim.uri.from_buf(bufnr),
 				version = vim.lsp.util.buf_versions[bufnr],
 			},
 		},

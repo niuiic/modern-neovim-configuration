@@ -20,7 +20,7 @@ local commands = {
 		for _, edit in ipairs(command.arguments[1].edits or {}) do
 			local start, finish = edit.range.start, edit.range["end"]
 			vim.api.nvim_buf_set_text(
-				vim.uri_to_bufnr(edit.fileName),
+				vim.uri.to_buf(edit.fileName),
 				start.line,
 				start.character,
 				finish.line,
